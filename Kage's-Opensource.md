@@ -1,13 +1,10 @@
 * j2s.py : Convert json data to shell format or find data
 
 Example)
-
 Base JSON Data : {'A':{'B':{'C':1,'D':2},'E':3,'F':4}}
 
 Find data of C :
-
 $ python j2s.py A/B/C "{'A':{'B':{'C':1,'D':2},'E':3,'F':4}}"
-
 1
 
 Find data of E :
