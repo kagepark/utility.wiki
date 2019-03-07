@@ -1,4 +1,4 @@
-**j2s.py **: Convert json data to shell format or find data
+* j2s.py : Convert json data to shell format or find data
 
 Example)
 
@@ -29,4 +29,4 @@ A/E="3"
 A/F="4"
 
 
-**ksort.py **: Sorting row by column
+* ksort.py : Sorting row by column
